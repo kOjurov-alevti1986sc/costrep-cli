@@ -1,0 +1,10 @@
+[project]
+name = 'costrep-cli'
+version = '0.1.0'
+description = 'Aggregate token usage logs into daily cost tables.'
+requires-python = '>=3.10'
+authors = [{ name = 'kOjurov-alevti1986sc' }]
+dependencies = []
+
+[project.scripts]
+costrep = 'costrep.cli:main'
